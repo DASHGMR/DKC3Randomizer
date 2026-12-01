@@ -24,7 +24,7 @@ An entrance randomizer for **Donkey Kong Country 3: Dixie Kong's Double Trouble!
   - Guarantees exactly one bonus barrel per boss per seed (no duplicate boss barrels, hidden boss warps, or Kastle KAOS in bonus barrels).
   - Defeating a regular boss routes cleanly back to Lakeside Limbo.
   - Returning to cleared boss arenas spawns a safe exit warp barrel without black/corrupted backgrounds.
-- **Title Screen Overlay**: Displays `TWITCH.TV/DASHGMR`, `RANDOMIZER`, and `#<seed>` directly on the title screen.
+- **Title Screen Overlay**: Displays `#<seed>` directly on the title screen.
 - **Post-Kastle KAOS STATS Screen**: Replaces the credits after defeating K. Rool at Kastle KAOS with a run summary:
   - `TOTAL TIME` (`H:MM:SS`)
   - `TOTAL UNQ ENT.` (`X/128`)
